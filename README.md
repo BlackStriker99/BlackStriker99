@@ -1,22 +1,23 @@
 ### Hi, I'm Brijesh 👋
 
-Full-stack & IoT developer at [SrashtaSoft](https://github.com/SrashtaSoft) in Ahmedabad, India. I build products end to end: from **ESP32 devices** sending data over **MQTT** to **AWS**, to the **ERP systems**, **AI chatbots** and **web and mobile apps** that people use every day.
+Full-stack & IoT developer at [SrashtaSoft](https://github.com/SrashtaSoft) in Ahmedabad, India, with 6+ years of Flutter. I build products end to end: from **ESP32 devices** sending data over **MQTT** to **AWS**, to the **ERP systems**, **AI chatbots** and **web and mobile apps** that people use every day.
 
 #### 🛠️ What I build
 
 | Area | What I've done |
 |---|---|
 | 📡 **IoT platforms** | ESP32 → MQTT → AWS IoT Core → Lambda → PostgreSQL |
-| 🏭 **ERP systems** | Inventory, sales and accounting workflows for real businesses |
+| 🏭 **Business platforms** | ERP, CRM, asset management, HRMS and digital signage systems, with React frontends on Django and FastAPI APIs |
 | 🤖 **AI chatbots** | LLM features with OpenAI, Gemini, LangChain and RAG (ChromaDB) in Django and FastAPI apps |
 | 🏠 **Smart home apps** | 4 years building a production Flutter app (Android, iOS, web) for smart thermostats and heating controls: MQTT device control, BLE provisioning, scheduling and energy insights, shipped as white-label apps for EU and US brands |
-| 🌐 **Web & mobile apps** | React, Next.js and Nuxt on the web, Flutter on mobile |
+| ⚙️ **Automation** | Invoice-processing pipelines with n8n, LLMs and Microsoft 365 |
+| 🌐 **Web & mobile apps** | React and Next.js on the web, Flutter on mobile |
 
 #### 🧰 Tech I use
 
-[![Tech stack](https://skillicons.dev/icons?i=react,nextjs,nuxtjs,vue,ts,js,py,flutter,dart,postgres,rabbitmq,aws&perline=12)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,js,nodejs,express,nestjs,py,django,fastapi,laravel,postgres,redis,docker,aws&perline=9)](https://skillicons.dev)
 
-**IoT & cloud:** ESP32 · MQTT · BLE · AWS IoT Core · AWS Lambda · AWS Cognito · Firebase · RabbitMQ · GraphQL
+**IoT & cloud:** ESP32 · MQTT · BLE · AWS IoT Core · AWS Lambda · AWS Cognito · Firebase · GraphQL
 
 #### 🌱 Right now
 
