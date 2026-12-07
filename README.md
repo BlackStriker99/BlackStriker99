@@ -6,14 +6,14 @@ Full-stack & IoT developer at [SrashtaSoft](https://github.com/SrashtaSoft) in A
 
 | Area | What I've done |
 |---|---|
-| 📡 **IoT platforms** | ESP32 → MQTT → AWS IoT Core → Lambda → PostgreSQL |
-| 🏭 **Business platforms** | ERP, CRM, equipment and car rental, asset management, HRMS and identity-verification platforms, with React frontends on Django, FastAPI, Node.js and NestJS APIs |
-| 🔌 **Device integrations** | Syncing on-site biometric attendance devices with a cloud ERP |
-| 🤖 **AI chatbots** | LLM features with OpenAI, Gemini, LangChain and RAG (ChromaDB) in Django and FastAPI apps |
 | 🏠 **Smart home apps** | 4 years building a production Flutter app (Android, iOS, web) for smart thermostats and heating controls: MQTT device control, BLE provisioning, scheduling and energy insights, shipped as white-label apps for EU and US brands |
-| 🖥️ **Digital signage** | Signage content management system, Flutter TV apps, and a self-hosted VPN network for the screens |
+| 🏭 **Business platforms** | ERP (equipment rental, multi-company), CRM, asset management, HRMS, car rental and digital signage systems, with React frontends on Django and FastAPI APIs |
+| 📡 **IoT platforms** | ESP32 sensors streaming over MQTT to AWS IoT Core or self-hosted brokers, stored in PostgreSQL, with Flutter apps for BLE and Wi-Fi provisioning and live data |
+| 🔗 **Integrations** | Bridging on-site biometric attendance devices to a cloud ERP; identity-verification backend for farmers |
+| 🤖 **AI chatbots** | LLM features with OpenAI, Gemini, LangChain and RAG (ChromaDB) in Django and FastAPI apps |
 | ⚙️ **Automation** | Invoice-processing pipelines with n8n, LLMs and Microsoft 365 |
-| 🌐 **Web & mobile apps** | React and Next.js on the web, Flutter on mobile |
+| 🌐 **Web, mobile & TV** | React and Next.js on the web, Flutter on mobile and Android TV, Node.js (Express, NestJS) APIs for a community platform |
+| 🛠️ **Infrastructure** | Docker deployments with nginx and TLS, and a self-hosted VPN for a digital signage TV network |
 
 #### 🧰 Tech I use
 
