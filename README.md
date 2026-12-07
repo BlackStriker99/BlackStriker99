@@ -22,3 +22,7 @@ Full-stack & IoT developer at [SrashtaSoft](https://github.com/SrashtaSoft) in A
 
 - Building IoT and AI-powered business products at SrashtaSoft
 - Open to collaborating on IoT, Flutter and full-stack projects
+
+#### 📫 Find me
+
+[LinkedIn](https://www.linkedin.com/in/brijesh-sakariya/) · Ahmedabad, India
