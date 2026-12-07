@@ -15,7 +15,7 @@ Full-stack & IoT developer at [SrashtaSoft](https://github.com/SrashtaSoft) in A
 
 #### 🧰 Tech I use
 
-[![Tech stack](https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,js,nodejs,express,nestjs,py,django,fastapi,laravel,postgres,redis,docker,aws&perline=9)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=flutter,dart,py,django,postgres,docker,react,js,ts,nodejs,express,aws,fastapi,nextjs,redis,laravel,nestjs&perline=9)](https://skillicons.dev)
 
 **IoT & cloud:** ESP32 · MQTT · BLE · AWS IoT Core · AWS Lambda · AWS Cognito · Firebase · GraphQL · Kibana
 
