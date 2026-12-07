@@ -8,7 +8,7 @@ Full-stack & IoT developer at [SrashtaSoft](https://github.com/SrashtaSoft) in A
 |---|---|
 | 📡 **IoT platforms** | ESP32 → MQTT → AWS IoT Core → Lambda → PostgreSQL |
 | 🏭 **ERP systems** | Inventory, sales and accounting workflows for real businesses |
-| 🤖 **AI chatbots** | Assistants connected to business data inside existing apps |
+| 🤖 **AI chatbots** | LLM features with OpenAI, Gemini, LangChain and RAG (ChromaDB) in Django and FastAPI apps |
 | 🏠 **Smart home apps** | 4 years building a production Flutter app (Android, iOS, web) for smart thermostats and heating controls: MQTT device control, BLE provisioning, scheduling and energy insights, shipped as white-label apps for EU and US brands |
 | 🌐 **Web & mobile apps** | React, Next.js and Nuxt on the web, Flutter on mobile |
 
