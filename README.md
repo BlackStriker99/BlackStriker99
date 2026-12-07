@@ -4,7 +4,7 @@ Full-stack & IoT developer at [SrashtaSoft](https://github.com/SrashtaSoft) in A
 
 #### 🛠️ What I build
 
-| | |
+| Area | What I've done |
 |---|---|
 | 📡 **IoT platforms** | ESP32 → MQTT → AWS IoT Core → Lambda → PostgreSQL |
 | 🏭 **ERP systems** | Inventory, sales and accounting workflows for real businesses |
